@@ -49,8 +49,7 @@ if comparison_file.exists():
     comparison_df = pd.read_csv(comparison_file)
 
     st.write("Complete model comparison results:")
-    st.dataframe(comparison_df, use_container_width=True)
-
+    st.dataframe(comparison_df, width="stretch")
 else:
     st.warning("Model comparison CSV file was not found.")
 
@@ -69,7 +68,7 @@ for graph_title, graph_name in graph_files:
 
     if graph_path.exists():
         st.subheader(graph_title)
-        st.image(str(graph_path), use_container_width=True)
+        st.image(str(graph_path), width="stretch")
     else:
         st.warning(f"Graph not found: {graph_name}")
 
@@ -86,8 +85,7 @@ unseen_file = REPORTS_DIR / "hybrid_unseen_attack_results.csv"
 if unseen_file.exists():
     unseen_df = pd.read_csv(unseen_file)
     st.write("Unseen attack evaluation details:")
-    st.dataframe(unseen_df, use_container_width=True)
-
+    st.dataframe(unseen_df, width="stretch")
 # Display the evaluation report
 st.header("📄 Complete Evaluation Report")
 
