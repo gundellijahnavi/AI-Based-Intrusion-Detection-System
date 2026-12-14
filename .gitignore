@@ -1,25 +1,59 @@
 
-# Python virtual environment
+# Python virtual environments
 venv/
 env/
+.venv/
+ENV/
 
 # Python cache files
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Jupyter Notebook checkpoints
+# Python packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Environment variables and secrets
+.env
+.envrc
+
+# Jupyter
 .ipynb_checkpoints/
 
-# VS Code settings
+# VS Code
 .vscode/
+
+# Other IDE settings
+.idea/
+.spyderproject
+.spyproject
 
 # Operating system files
 .DS_Store
 Thumbs.db
 
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
 
-# Dataset files
+# Python tool caches
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.dmypy.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Dataset files - keep local, do not upload
 data/raw/*.txt
-
-# Generated processed datasets
 data/*.csv
