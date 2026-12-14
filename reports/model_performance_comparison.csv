@@ -1,0 +1,4 @@
+Model,Accuracy (%),Precision (%),Attack Recall (%),F1 Score (%),False Positive Rate (%),False Positives,Missed Attacks
+Improved Random Forest,77.68,96.85,62.83,76.22,2.7,262,4770
+Isolation Forest,78.92,96.03,65.67,78.0,3.58,348,4405
+Hybrid Model,82.72,95.46,73.12,82.81,4.59,446,3450

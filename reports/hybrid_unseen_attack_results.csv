@@ -1,0 +1,18 @@
+Attack Type,Total Records,Detected,Missed,Detection Rate (%)
+apache2,737,695,42,94.3
+httptunnel,133,112,21,84.21
+mailbomb,293,0,293,0.0
+mscan,996,943,53,94.68
+named,17,5,12,29.41
+processtable,685,253,432,36.93
+ps,15,3,12,20.0
+saint,319,315,4,98.75
+sendmail,14,0,14,0.0
+snmpgetattack,178,0,178,0.0
+snmpguess,331,0,331,0.0
+sqlattack,2,1,1,50.0
+udpstorm,2,2,0,100.0
+worm,2,0,2,0.0
+xlock,9,1,8,11.11
+xsnoop,4,2,2,50.0
+xterm,13,6,7,46.15
